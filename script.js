@@ -70,27 +70,19 @@ function setupReveal() {
   const items = letter.querySelectorAll(".paper__body > *, .paper__footer > *");
   items.forEach((el) => el.classList.add("reveal"));
 
-  if (!("IntersectionObserver" in window) || reduceMotion) {
+  if (reduceMotion) {
     items.forEach((el) => el.classList.add("in"));
     return;
   }
 
-  const io = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("in");
-          io.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
-  );
-
+  // Todo el contenido aparece en cuanto se abre la carta,
+  // con una entrada suave y escalonada (sin necesidad de hacer scroll).
   items.forEach((el, i) => {
-    el.style.transitionDelay = i < 2 ? i * 0.25 + 0.6 + "s" : "0s";
-    io.observe(el);
+    el.style.transitionDelay = 0.3 + i * 0.12 + "s";
   });
+  requestAnimationFrame(() =>
+    requestAnimationFrame(() => items.forEach((el) => el.classList.add("in")))
+  );
 }
 
 /* ---------- Abrazo: lluvia de corazones ---------- */
