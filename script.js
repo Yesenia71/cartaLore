@@ -4,7 +4,7 @@
    ========================================================== */
 const CONFIG = {
   saludo: "Querida Lore:",            // saludo de la carta
-  firma: "Su hija del corazón",        // ej: "Tu Yesenia" o "Su hijo del corazón"
+  firma: "Yese",                       // firma de la carta
 };
 
 document.getElementById("greeting").textContent = CONFIG.saludo;
