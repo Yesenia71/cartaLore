@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6ece1" />
+  <meta name="description" content="Una carta de agradecimiento escrita con todo el corazón." />
+  <title>Para Lore, con todo mi cariño</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Pétalos que caen -->
+  <div class="petals" aria-hidden="true"></div>
+
+  <!-- Portada con sobre -->
+  <section id="intro" class="intro">
+    <p class="intro__hint">Lore, tienes una carta</p>
+    <button class="envelope" id="envelope" aria-label="Abrir la carta">
+      <span class="envelope__back"></span>
+      <span class="envelope__paper">
+        <span class="envelope__paper-line"></span>
+        <span class="envelope__paper-line"></span>
+        <span class="envelope__paper-line short"></span>
+      </span>
+      <span class="envelope__front"></span>
+      <span class="envelope__flap"></span>
+      <span class="envelope__seal">♥</span>
+    </button>
+    <p class="intro__tap">Toca el sobre para abrirla</p>
+  </section>
+
+  <!-- La carta -->
+  <main id="letter" class="letter" hidden>
+    <article class="paper">
+      <header class="paper__header">
+        <span class="paper__ornament" aria-hidden="true">❦</span>
+        <h1 class="paper__greeting" id="greeting">Querida Lore:</h1>
+      </header>
+
+      <div class="paper__body">
+        <p>Hay personas que llegan a nuestra vida como un regalo que no sabíamos que necesitábamos. Usted, Lore, fue eso para mí.</p>
+
+        <p>Llegué a su casa con una maleta y muchas dudas, sin saber muy bien qué me esperaba. Y usted me abrió la puerta como si me hubiera estado esperando desde siempre. No solo me dio un techo: me dio un lugar en su mesa, un sitio en sus conversaciones y, sobre todo, un espacio en su corazón.</p>
+
+        <p>Gracias por cada plato servido con cariño. Por preguntarme cómo me había ido, incluso cuando yo respondía «bien» sin ganas. Por los consejos que me dio sin que yo los pidiera, y que resultaron ser justo lo que necesitaba escuchar. Gracias por su paciencia, por las risas en la cocina, por cuidarme en los días difíciles y por celebrar conmigo los días buenos.</p>
+
+        <blockquote class="paper__quote">Usted me enseñó que la familia no es solo la que nos toca, sino también la que nos elige.</blockquote>
+
+        <p>Y para mí es una fortuna inmensa que usted me haya elegido.</p>
+
+        <p>Hoy me toca irme, y aunque la maleta va llena, lo más valioso que me llevo no cabe en ella. Me llevo su ejemplo, su ternura y esa manera tan suya de convertir una casa en un hogar. Me llevo el olor de su cocina, su voz llamándome a la mesa, y la certeza de que en algún lugar del mundo hay una puerta que siempre estará abierta para mí.</p>
+
+        <p>No me voy del todo. Una parte de mí se queda aquí, entre estas paredes que me vieron reír, crecer y, a veces, llorar. Y una parte de usted viene conmigo a donde quiera que vaya.</p>
+
+        <p>Si algún día logro hacer por alguien la mitad de lo que usted hizo por mí, sabré que aprendí de la mejor.</p>
+
+        <p class="paper__thanks">
+          Gracias por quererme sin tener que hacerlo.<br />
+          Gracias por hacerme parte de su familia.<br />
+          Gracias, Lore, por ser mi hogar.
+        </p>
+
+        <p>La quiero con todo mi corazón, y la llevaré conmigo siempre.</p>
+      </div>
+
+      <footer class="paper__footer">
+        <p class="paper__closing">Con amor y gratitud eterna,</p>
+        <p class="paper__signature" id="signature">Su hija del corazón</p>
+        <p class="paper__ps"><strong>P.D.</strong> Prometo volver. Guárdeme un lugar en la mesa. ♥</p>
+      </footer>
+    </article>
+
+    <div class="actions">
+      <button class="btn" id="hugBtn" type="button">Enviar un abrazo 🤗</button>
+      <button class="btn btn--ghost" id="replayBtn" type="button">Volver a abrir</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
